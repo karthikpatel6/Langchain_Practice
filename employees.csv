@@ -1,0 +1,11 @@
+employee_id,name,department,position,salary,hire_date,email,phone,years_experience
+EMP001,Alice Johnson,Engineering,Senior Software Engineer,120000,2020-03-15,alice.johnson@company.com,555-0101,8
+EMP002,Bob Smith,Sales,Sales Manager,95000,2019-06-20,bob.smith@company.com,555-0102,12
+EMP003,Carol White,Marketing,Marketing Specialist,75000,2021-01-10,carol.white@company.com,555-0103,5
+EMP004,David Brown,Engineering,DevOps Engineer,115000,2021-07-01,david.brown@company.com,555-0104,7
+EMP005,Emma Davis,Human Resources,HR Manager,85000,2018-09-05,emma.davis@company.com,555-0105,10
+EMP006,Frank Miller,Engineering,Junior Developer,65000,2023-02-15,frank.miller@company.com,555-0106,2
+EMP007,Grace Lee,Sales,Sales Representative,60000,2022-04-10,grace.lee@company.com,555-0107,3
+EMP008,Henry Wilson,Finance,Finance Analyst,80000,2020-11-20,henry.wilson@company.com,555-0108,6
+EMP009,Iris Martinez,Marketing,Content Creator,70000,2021-08-15,iris.martinez@company.com,555-0109,4
+EMP010,Jack Anderson,Engineering,Tech Lead,130000,2019-01-10,jack.anderson@company.com,555-0110,15

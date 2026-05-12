@@ -3,3 +3,14 @@ langchain-core
 langchain-community
 langchain-google-genai
 langchain-groq
+pypdf
+bs4
+langchain_huggingface
+huggingface-hub
+transformers
+sentence-transformers
+chromadb
+langchain-chroma
+faiss-cpu
+wikipedia
+streamlit
